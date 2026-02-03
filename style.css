@@ -1,0 +1,92 @@
+*{margin: 0;
+padding: 0;
+}
+#hero{
+    background-image: linear-gradient(rgba(8, 6, 6, 0.763)), url("https://assets.nflxext.com/ffe/siteui/vlv3/cc73e7c7-7860-4ef4-8fc8-1baf24569d2f/web/PK-en-20260126-TRIFECTA-perspective_6285f8e4-4051-4d0c-9c27-27f2bbed3420_large.jpg");
+    display: flex;
+    justify-content: space-between;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    flex-direction: column;
+}
+.login{
+    display: flex;
+    justify-content: space-between;
+}
+.login img{
+    width: 200px;
+    margin-left: 7rem;
+    height: 100px;
+}
+.login button{
+    width: 80px;
+    height: 40px;
+    background-color: red;
+    margin-top: 2rem;
+    margin-right: 7rem;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.hero-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    margin-top: 2rem;
+    margin-bottom: 9rem;
+}
+.hero-content h1{
+    font-size: 6rem;
+    text-align: center;
+    font-weight: bold;
+}
+.hero-content p{
+    font-size: 20px;
+    font-weight: bold;
+}
+.hero-content input{
+    width: 500px;
+    height: 50px;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+}
+.hero-content button{
+    width: 200px;
+    height: 50px;
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.input-group{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+}
+.input-group input{
+    width: 500px;
+    height: 50px;
+    border: white 1px solid;
+    outline: none;
+    font-size: 15px;
+    border-radius: 5px;
+    padding: 10px;
+    background-color: rgba(128, 128, 128, 0.349);
+}
+.input-group button{
+    width: 200px;
+    height: 50px;
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
